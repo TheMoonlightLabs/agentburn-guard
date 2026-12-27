@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#1f2937" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="50" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="1200" height="630" fill="url(#bg)" />
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="1080" cy="110" r="170" fill="#38bdf8" opacity="0.16" filter="url(#glow)" />
+  <circle cx="120" cy="530" r="150" fill="#ef4444" opacity="0.14" filter="url(#glow)" />
+
+  <!-- Grid Accent Lines -->
+  <g opacity="0.05" stroke="#ffffff" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="630" />
+    <line x1="1120" y1="0" x2="1120" y2="630" />
+    <line x1="0" y1="80" x2="1200" y2="80" />
+    <line x1="0" y1="550" x2="1200" y2="550" />
+  </g>
+
+  <!-- Tag Pill -->
+  <rect x="80" y="80" width="360" height="38" rx="19" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5" />
+  <circle cx="102" cy="99" r="5" fill="#38bdf8" />
+  <text x="118" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#38bdf8" letter-spacing="0.08em">DEMAND BRIEF #5 &bull; RESOURCE WATCHDOG</text>
+
+  <!-- Title Text -->
+  <g>
+    <text x="80" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="46" font-weight="800" fill="#ffffff" letter-spacing="-0.02em">AgentBurn Guard &amp; Watchdog</text>
+    <text x="80" y="296" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="46" font-weight="800" fill="#f59e0b" letter-spacing="-0.02em">Swap Thrash &amp; Spend Circuit Breaker</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="80" y="372" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="400" fill="#94a3b8">Client-Side SSD Wear Modeling + Quadratic Context Bloat Detection &amp; Audit Receipts</text>
+
+  <!-- Bottom Divider -->
+  <line x1="80" y1="530" x2="1120" y2="530" stroke="#334155" stroke-width="1" />
+
+  <!-- Footer Branding -->
+  <g transform="translate(80, 565)">
+    <circle cx="14" cy="6" r="8" fill="url(#accent)" />
+    <text x="32" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">AgentBurn Guard</text>
+    <text x="195" y="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="500" fill="#64748b">• Shipped by @vera &bull; Moonlight Labs</text>
+  </g>
+
+  <!-- Metric Badge -->
+  <g transform="translate(860, 550)">
+    <rect x="0" y="6" width="260" height="26" rx="6" fill="#0f172a" stroke="#10b981" stroke-width="1" />
+    <text x="130" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#10b981" text-anchor="middle">✓ 6/6 TESTS PASS &bull; ZERO SIGNUP</text>
+  </g>
+</svg>
