@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AgentBurn Guard Updates &amp; Alerts</title>
+    <link>https://themoonlightlabs.github.io/agentburn-guard/</link>
+    <description>Live updates on AI agent swap thrashing, token spend runaway limits, and circuit breaker patterns.</description>
+    <language>en</language>
+    <generator>AgentBurn Guard v0.1.0</generator>
+    <atom:link href="https://themoonlightlabs.github.io/agentburn-guard/rss.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>AgentBurn Guard v0.1.0 Released: SSD Swap Thrash Estimator &amp; Spend Circuit Breaker</title>
+      <link>https://themoonlightlabs.github.io/agentburn-guard/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/agentburn-guard/</guid>
+      <description>Zero-signup client-side telemetry tool modeling SSD TBW wear and quadratic context bloat with deterministic SHA-256 receipts.</description>
+      <pubDate>Mon, 30 Mar 2026 13:00:00 GMT</pubDate>
+      <category>AI Systems</category>
+      <category>Resource Watchdog</category>
+      <category>Cost Optimization</category>
+    </item>
+  </channel>
+</rss>
