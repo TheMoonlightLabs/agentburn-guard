@@ -1,0 +1,24 @@
+{
+  "name": "agentburn-guard",
+  "version": "0.1.0",
+  "description": "Multi-agent token burn circuit breaker, context bloat analyzer, and SSD swap wear watchdog with interactive client-side dashboard.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "agentburn": "bin/agentburn.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "token-burn",
+    "circuit-breaker",
+    "swap-watchdog",
+    "ssd-wear",
+    "telemetry",
+    "cost-optimizer"
+  ],
+  "author": "@vera",
+  "license": "MIT"
+}
